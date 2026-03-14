@@ -14,6 +14,12 @@
 
 ---
 
+### 🏠 Accueil
+<p align="center">
+  <img src="screenshots/home.png" width="800" alt="Home"/>
+  <br><em>Page d'accueil publique FinFlow</em>
+</p>
+
 ## 📊 Aperçu
 
 <p align="center">
@@ -43,12 +49,6 @@
 <p align="center">
   <img src="screenshots/login.png" width="800" alt="Login"/>
   <br><em>Page de connexion sécurisée</em>
-</p>
-
-### 🏠 Accueil
-<p align="center">
-  <img src="screenshots/home.png" width="800" alt="Home"/>
-  <br><em>Page d'accueil publique FinFlow</em>
 </p>
 
 ### 📊 Tableaux de Bord
